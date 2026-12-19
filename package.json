@@ -1,0 +1,19 @@
+{
+  "name": "tp-redis-products",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API Express de produits avec pagination MongoDB et cache Redis par URL",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0",
+    "redis": "^5.10.0"
+  }
+}
